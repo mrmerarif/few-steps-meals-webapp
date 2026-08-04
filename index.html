@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CSE310 – Few Steps Meals | Merari Flores</title>
+
+  <meta name="description"
+        content="Few Steps Meals is a simple recipe viewer that displays quick, budget-friendly meals using JavaScript.">
+  <meta name="author" content="Merari Flores">
+
+  <link rel="stylesheet" href="styles/main.css">
+
+  <!-- Lodash -->
+  <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+
+  <!-- Homepage + About logic -->
+  <script src="scripts/app.js" defer></script>
+
+  <!-- Dark mode -->
+  <script src="scripts/darkmode.js" defer></script>
+</head>
+
+<body class="fsm-home">
+
+  <header>
+    <span id="course-title">CSE310 – Applied Programming</span>
+    <h1>Few Steps Meals</h1>
+
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="fsm-home">
+
+    <section class="hero-full">
+      <img src="images/crepe-large.webp" alt="Crepe" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2>Simple, Few-Step Recipes</h2>
+        <p>Discover quick, easy meals using ingredients you already have at home.</p>
+      </div>
+    </section>
+
+    <div class="highlight-row">
+      <article class="card recipe-of-day">
+        <h3>Recipe of the Day</h3>
+        <img src="images/veggie-stir-fry-small1.webp" alt="Veggie stir fry" class="recipe-of-day-img">
+        <div id="recipe-of-day-content"></div>
+      </article>
+
+      <article class="card shared-recipes-preview">
+        <h3>About This App</h3>
+        <img src="images/simple-veggie-pasta3.webp" alt="Featured recipes" class="shared-recipes-img">
+        <p>Few Steps Meals uses JavaScript to dynamically display recipes, featured ideas, and ingredient insights.</p>
+      </article>
+    </div>
+
+    <div class="featured-row">
+      <article class="card" id="most-popular-card">
+        <h3>Most Popular</h3>
+        <div id="most-popular-content"></div>
+      </article>
+
+      <article class="card" id="budget-week-card">
+        <h3>Budget Meal</h3>
+        <div id="budget-week-content"></div>
+      </article>
+
+      <article class="card" id="quick-five-card">
+        <h3>Quick 5-Minute</h3>
+        <div id="quick-five-content"></div>
+      </article>
+    </div>
+
+    <div class="specialty-row">
+      <article class="card specialty-card" id="five-ingredient-card">
+        <h3>5 Ingredients</h3>
+        <div id="five-ingredient-content"></div>
+      </article>
+
+      <article class="card specialty-card" id="five-ten-card">
+        <h3>6–10 Ingredients</h3>
+        <div id="five-ten-content"></div>
+      </article>
+
+      <article class="card specialty-card" id="special-recipes-card">
+        <div class="badge">Weekend Special</div>
+        <h3>Special Recipes</h3>
+        <div id="special-recipes-content"></div>
+      </article>
+    </div>
+
+  </main>
+
+  <button id="darkmode-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  <footer>
+    <p>© 2026 Merari Flores – CSE310</p>
+  </footer>
+
+</body>
+
+</html>

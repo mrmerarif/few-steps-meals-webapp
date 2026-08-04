@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CSE310 | Few Steps Meals – About | Merari Flores</title>
+
+  <meta name="description" content="Learn more about the Few Steps Meals recipe app.">
+  <meta name="author" content="Merari Flores">
+
+  <link rel="stylesheet" href="styles/main.css">
+
+  <!-- Lodash (used in app.js for recursion demo) -->
+  <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+
+  <!-- Homepage + About logic -->
+  <script src="scripts/app.js" defer></script>
+
+  <!-- Dark mode toggle -->
+  <script src="scripts/darkmode.js" defer></script>
+</head>
+
+<body class="fsm-about">
+
+  <header>
+    <span id="course-title">CSE310 – Applied Programming</span>
+    <h1>About Few Steps Meals</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="about.html" class="active">About</a>
+    </nav>
+  </header>
+
+  <main class="fsm-about">
+
+    <!-- HERO -->
+    <section class="hero-full">
+      <img src="images/fresh-ingredients-large.webp" alt="Fresh ingredients ready for cooking" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2>Cooking Made Simple</h2>
+        <p>Few Steps Meals focuses on easy, approachable recipes that use ingredients you already have at home.</p>
+      </div>
+    </section>
+
+    <!-- JS‑generated content -->
+    <section id="about-info"></section>
+
+  </main>
+
+  <button id="darkmode-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  <footer>
+    <p>© 2026 Merari Flores – CSE310</p>
+  </footer>
+
+</body>
+
+</html>
